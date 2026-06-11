@@ -13,10 +13,10 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "mintlify": "^4.2.3"
+    "mintlify": "^4.2.614"
   },
   "dependencies": {
-    "@c15t/react": "^1.7.1",
+    "@c15t/react": "^2.1.0",
     "axios": "^1.13.2",
     "tar-fs": "^3.1.1"
   }
